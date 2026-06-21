@@ -1,0 +1,19 @@
+[
+  {
+    "id": "1",
+    "title": "Setup project repository",
+    "description": "Initialize Git repo and set up project structure",
+    "completed": true,
+    "priority": "high",
+    "createdAt": "2026-06-20T10:00:00.000Z",
+    "updatedAt": "2026-06-21T06:40:27.931Z"
+  },
+  {
+    "id": "3",
+    "title": "Write unit tests",
+    "description": "Cover all CRUD operations with test cases",
+    "completed": false,
+    "priority": "low",
+    "createdAt": "2026-06-20T12:00:00.000Z"
+  }
+]
