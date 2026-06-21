@@ -1,0 +1,65 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #f0f4f8;
+  min-height: 100vh;
+}
+
+/* Navbar styling */
+.app-navbar {
+  background: linear-gradient(135deg, #1976d2 0%, #1565c0 100%);
+  padding: 0.75rem 1.5rem;
+  box-shadow: 0 2px 8px rgba(25, 118, 210, 0.4);
+}
+
+.app-navbar .navbar-brand {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #fff !important;
+  letter-spacing: 0.5px;
+}
+
+.app-navbar .navbar-text {
+  color: rgba(255, 255, 255, 0.85) !important;
+  font-size: 0.9rem;
+}
+
+/* Stats cards */
+.stat-card {
+  border-radius: 12px;
+  border: none;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.stat-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+}
+
+/* Filter pills */
+.filter-btn {
+  border-radius: 20px !important;
+  font-size: 0.85rem;
+  padding: 0.3rem 1rem;
+}
+
+/* Task table */
+.task-table-wrapper {
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+  .stat-card .display-6 {
+    font-size: 1.5rem;
+  }
+  .app-navbar .navbar-text {
+    display: none;
+  }
+}
